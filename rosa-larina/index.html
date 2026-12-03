@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Итоги 2026 в Сетке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Neucha&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful year-in-review, like a music-app "wrapped" story
+   IDEA: a phone story reel you tap through
+   PICTURE: each full-bleed 9:16 card is the picture
+   COLOUR and TYPE: Setka ambassador palette — gray, electric violet, lilac, yellow; Unbounded + Neucha + Inter
+   LAYOUT: one centred story frame scaled to the screen, progress bars on top */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#1a1a1a;color:#F0F0F0;font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+.page{height:100dvh;display:flex;align-items:center;justify-content:center;gap:24px;padding:12px}
+.stage{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 20px 60px #000a;flex:none;touch-action:pan-x}
+.reel{display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.reel::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden}
+.card{position:absolute;left:0;top:0;width:540px;height:960px;transform-origin:0 0;overflow:hidden;user-select:none;-webkit-user-select:none}
+.cap{font-size:13px;font-weight:700;letter-spacing:.12em}
+.bars{position:absolute;left:14px;right:14px;top:12px;display:flex;gap:4px;z-index:3;pointer-events:none}
+.bar{flex:1;height:3px;border-radius:3px;background:#ffffff40;overflow:hidden;mix-blend-mode:difference}
+.bar i{display:block;height:100%;width:0;background:#fff}
+.nav{width:48px;height:48px;border-radius:50%;border:0;background:#ffffff14;color:#F4F1EA;cursor:pointer;display:grid;place-items:center;flex:none}
+.nav:hover{background:#ffffff26}.nav:disabled{opacity:.25;cursor:default}
+.nav:focus-visible,.again:focus-visible{outline:2px solid #FFD13B;outline-offset:3px}
+.again{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:4;border:0;border-radius:999px;padding:12px 22px;min-height:44px;font:700 16px Inter,sans-serif;background:#5200DB;color:#F0F0F0;cursor:pointer;display:none;white-space:nowrap}
+.again.on{display:block}
+.hint{position:fixed;bottom:10px;left:0;right:0;text-align:center;font-size:13px;color:#F4F1EA80;pointer-events:none}
+@media(max-width:700px){.nav{display:none}.page{padding:0}.stage{border-radius:0;box-shadow:none}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){.reel{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="page">
+<button class="nav" id="prev" aria-label="Предыдущая карточка"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="stage" id="stage">
+<div class="bars" id="bars"></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Итоги года: листайте влево и вправо">
+<section class="slide" style="background: #F0F0F0" aria-label="1 из 11: Твой 2026 в Сетке"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #F0F0F0; color: #222222"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp1" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#D98FE6"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp1)"><polygon points="270,620 257,-80 382,-71"/><polygon points="270,620 670,46 767,127"/><polygon points="270,620 931,391 962,513"/><polygon points="270,620 940,823 893,940"/><polygon points="270,620 692,1178 585,1245"/><polygon points="270,620 283,1320 158,1311"/><polygon points="270,620 -130,1194 -227,1113"/><polygon points="270,620 -391,849 -422,727"/><polygon points="270,620 -400,417 -353,300"/><polygon points="270,620 -152,62 -45,-5"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>01/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 56px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #222222; text-align: center">твой 2026<br>в сетке</h2>
+<p style="margin: 0; text-align: center; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; color: #222222">Роза Ларина · Product growth manager</p>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 22px">
+<span style="display: inline-block; align-self: center; transform: rotate(-4deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 34px; line-height: 1.1; white-space: nowrap">100 постов</span>
+<span style="display: inline-block; align-self: center; transform: rotate(3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 34px; line-height: 1.1; white-space: nowrap">714 комментов</span>
+<span style="display: inline-block; align-self: center; transform: rotate(-2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 34px; line-height: 1.1; white-space: nowrap">239 собеседников</span>
+</div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 32px; color: #5200DB">листай дальше →</span></div></div></div></div></section><section class="slide" style="background: #9437FF" aria-label="2 из 11: Ты написала книгу"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #9437FF; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp2" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="46" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="2" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#F0F0F0"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp2)"><ellipse cx="570" cy="40" rx="90" ry="120"/><ellipse cx="-30" cy="960" rx="170" ry="150"/><ellipse cx="580" cy="640" rx="70" ry="140"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>02/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #F0F0F0; text-align: left">ты написала<br>целую книгу</h2>
+<div style="flex-grow: 1"></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 98px; line-height: 0.92; letter-spacing: -0.04em; color: #F0F0F0">17 215</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.35; color: #F0F0F0">слов за 2026 год</p>
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 30px; line-height: 1.1; white-space: nowrap">≈ 70 книжных страниц</span>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; gap: 14px; flex-wrap: wrap">
+<span style="display: inline-block; align-self: flex-start; transform: rotate(2deg); background: #5200DB; color: #F0F0F0; border: 3px solid #F0F0F0; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">172 слова — средний пост</span>
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-2deg); background: #5200DB; color: #F0F0F0; border: 3px solid #F0F0F0; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">445 — самый длинный</span>
+</div></div></div></div></section><section class="slide" style="background: #F0F0F0" aria-label="3 из 11: Полтора стадиона"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #F0F0F0; color: #222222"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp3" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="50" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="9" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#9437FF"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp3)"><ellipse cx="140" cy="980" rx="260" ry="220"/><ellipse cx="460" cy="1000" rx="220" ry="200"/></g></svg><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp31" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="40" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="5" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#D98FE6"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp31)"><ellipse cx="520" cy="40" rx="120" ry="140"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>03/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #222222; text-align: left">тебя прочитали<br>полтора стадиона</h2>
+<div style="flex-grow: 1"></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 92px; line-height: 0.92; letter-spacing: -0.04em; color: #5200DB">128 514</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 21px; line-height: 1.35; color: #222222">просмотров за год — больше, чем полтора заполненных «Лужников»</p>
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; white-space: nowrap">1 стадион = 81 000 мест</span>
+<div style="flex-grow: 1"></div><div style="flex-grow: 1"></div></div></div></div></section><section class="slide" style="background: #222222" aria-label="4 из 11: Самый длинный стрик"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #222222; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp4" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="40" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="6" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#5200DB"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp4)"><ellipse cx="270" cy="1040" rx="420" ry="230"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>04/11</span></div><div style="display: flex; align-items: center; justify-content: space-between; background: #9437FF; border: 2px solid #222222; outline: 2px solid #9437FF; border-radius: 999px; padding: 12px 22px; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.01em; text-transform: uppercase; color: #F0F0F0"><span>стрик года</span><svg aria-hidden="true" width="34" height="20" viewBox="0 0 34 20"><path d="M3 4 L17 16 L31 3" stroke="#F0F0F0" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 170px; line-height: 0.92; letter-spacing: -0.04em; color: #F0F0F0">13</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.35; color: #F0F0F0">недель подряд — хотя бы один пост каждую неделю</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px; border-bottom: 3px dotted #AEB3C8; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">42 из 49 недель года — с постами</div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px;  font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">самая долгая пауза — 23 дня</div></div>
+</div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 36px; color: #F0F0F0; text-align: center">с 24 марта по 16 апреля</span><svg aria-hidden="true" width="320" height="14" viewBox="0 0 320 14" style="display: block"><path d="M4 9 C 96 4, 224 3, 316 6" stroke="#FFD13B" stroke-width="6" fill="none" stroke-linecap="round"/></svg></div></div></div></div></section><section class="slide" style="background: #F0F0F0" aria-label="5 из 11: Утренний автор"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #F0F0F0; color: #222222"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp5" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="36" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="8" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#FFD13B"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp5)"><ellipse cx="560" cy="40" rx="100" ry="100"/></g></svg><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp51" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="46" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="12" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#D98FE6"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp51)"><ellipse cx="40" cy="960" rx="200" ry="160"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>05/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 42px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #222222; text-align: left">ты —<br>утренний автор</h2>
+<div style="flex-grow: 1"></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 170px; line-height: 0.92; letter-spacing: -0.04em; color: #5200DB">58</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.35; color: #222222">постов из 100 вышли с 8 до 11 утра</p>
+<div role="img" aria-label="Посты по часам публикации: пик с 8 до 11 утра" style="display: flex; gap: 4px; height: 170px; align-items: flex-end"><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 7px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">6</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 7px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 133px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #FFD13B"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 133px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #FFD13B"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">9</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 140px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #FFD13B"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 42px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 56px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">12</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 21px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 42px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 28px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">15</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 21px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 21px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 14px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">18</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 21px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 4px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 7px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299">21</span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 4px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div><div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; justify-content: flex-end; height: 100%"><div style="width: 100%; height: 7px; border-radius: 8px; border: 2px solid #5200DB; box-sizing: border-box; background: #F0F0F0"></div><span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #22222299"></span></div></div>
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 25px; line-height: 1.1; white-space: nowrap">а читатели чаще всего пишут в 10 утра</span></div></div></div></section><section class="slide" style="background: #222222" aria-label="6 из 11: Слово года"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #222222; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp6" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="36" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="10" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#5200DB"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp6)"><ellipse cx="270" cy="1010" rx="440" ry="200"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>06/11</span></div><div style="display: flex; align-items: center; justify-content: space-between; background: #9437FF; border: 2px solid #222222; outline: 2px solid #9437FF; border-radius: 999px; padding: 12px 22px; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.01em; text-transform: uppercase; color: #F0F0F0"><span>слово года</span><svg aria-hidden="true" width="34" height="20" viewBox="0 0 34 20"><path d="M3 4 L17 16 L31 3" stroke="#F0F0F0" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 52px; line-height: 1; letter-spacing: -0.03em; color: #D98FE6; text-transform: lowercase">исследо&shy;вания</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; color: #F0F0F0">52 раза за год</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px; border-bottom: 3px dotted #AEB3C8; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">резюме — 49</div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px; border-bottom: 3px dotted #AEB3C8; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">продукт — 43</div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px;  font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">работа — 34</div></div>
+</div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 34px; color: #F0F0F0; text-align: center">#исследования — тег №1</span><svg aria-hidden="true" width="360" height="14" viewBox="0 0 360 14" style="display: block"><path d="M4 9 C 108 4, 252 3, 356 6" stroke="#FFD13B" stroke-width="6" fill="none" stroke-linecap="round"/></svg></div></div></div></div></section><section class="slide" style="background: #F0F0F0" aria-label="7 из 11: Реакции"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #F0F0F0; color: #222222"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp7" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="14" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#D98FE6"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp7)"><polygon points="270,700 502,-170 686,-98"/><polygon points="270,700 1049,249 1129,430"/><polygon points="270,700 1140,932 1068,1116"/><polygon points="270,700 721,1479 540,1559"/><polygon points="270,700 38,1570 -146,1498"/><polygon points="270,700 -509,1151 -589,970"/><polygon points="270,700 -600,468 -528,284"/><polygon points="270,700 -181,-79 0,-159"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>07/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #222222; text-align: left">тебя любят<br>без лишних слов</h2>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 150px; line-height: 0.92; letter-spacing: -0.04em; color: #5200DB">95%</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 21px; line-height: 1.35; color: #222222">реакций — лайки: 1075 из 1136</p>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; justify-content: center; align-items: flex-end; gap: 6px"><svg aria-hidden="true" width="120" height="100" viewBox="0 0 120 100"><path d="M60 8 C 92 8, 114 26, 112 48 C 110 70, 88 84, 60 84 C 52 84, 44 83, 38 80 L 18 94 L 24 72 C 12 64, 6 56, 8 46 C 10 24, 30 8, 60 8 Z" fill="#F0F0F0" stroke="#5200DB" stroke-width="4" stroke-linejoin="round"/><path d="M34 52 C 40 36, 44 40, 46 54 C 50 36, 56 40, 58 54 C 64 38, 70 40, 72 54 C 78 40, 84 42, 86 50" stroke="#5200DB" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg><svg aria-hidden="true" width="120" height="110" viewBox="0 0 120 110"><path d="M60 100 C 20 70, 4 50, 8 28 C 12 8, 40 2, 60 26 C 80 2, 110 8, 112 30 C 114 52, 96 72, 60 100 Z" fill="#D98FE6" stroke="#5200DB" stroke-width="4" stroke-linejoin="round"/></svg><svg aria-hidden="true" width="90" height="120" viewBox="0 0 90 120"><path d="M45 114 C 14 112, 4 84, 14 60 C 20 46, 22 30, 18 8 C 40 20, 50 36, 52 52 C 58 42, 62 34, 62 22 C 82 44, 88 70, 80 90 C 74 106, 62 114, 45 114 Z" fill="#FFD13B" stroke="#5200DB" stroke-width="4" stroke-linejoin="round"/><circle cx="46" cy="84" r="10" fill="none" stroke="#5200DB" stroke-width="4"/></svg></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center">
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">45 хлопушек</span><span style="display: inline-block; align-self: flex-start; transform: rotate(2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">6 слёз</span><span style="display: inline-block; align-self: flex-start; transform: rotate(-2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">5 шоков</span><span style="display: inline-block; align-self: flex-start; transform: rotate(3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">3 смеха</span><span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px; line-height: 1.1; white-space: nowrap">2 злости</span>
+</div></div></div></div></section><section class="slide" style="background: #9437FF" aria-label="8 из 11: Суперсила"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #9437FF; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp8" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="46" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="15" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#F0F0F0"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp8)"><ellipse cx="0" cy="940" rx="200" ry="180"/><ellipse cx="540" cy="300" rx="120" ry="200"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>08/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #F0F0F0; text-align: left">твоя суперсила —<br>вопрос<br>в заголовке</h2>
+<div style="flex-grow: 1"></div>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 190px; line-height: 0.92; letter-spacing: -0.04em; color: #FFD13B">×4</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.35; color: #F0F0F0">больше комментариев, когда первая строка поста — вопрос</p>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; white-space: nowrap">19,9 коммента — с вопросом</span>
+<span style="display: inline-block; align-self: flex-start; transform: rotate(2deg); background: #5200DB; color: #F0F0F0; border: 3px solid #F0F0F0; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; white-space: nowrap">4,5 — без вопроса</span>
+</div></div></div></div></section><section class="slide" style="background: #F0F0F0" aria-label="9 из 11: Охват — не любовь"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #F0F0F0; color: #222222"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp9" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="20" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="16" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#AEB3C8"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp9)"><polygon points="270,980 -585,698 -474,473"/><polygon points="270,980 -43,136 203,83"/><polygon points="270,980 735,209 930,368"/><polygon points="270,980 1162,863 1160,1114"/><polygon points="270,980 918,1605 720,1759"/><polygon points="270,980 186,1876 -59,1818"/><polygon points="270,980 -483,1473 -590,1245"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>09/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #222222; text-align: left">охват ≠ любовь</h2>
+<div style="background: #F0F0F0; color: #222222; border: 3px solid #5200DB; border-radius: 26px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; position: relative"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px">самый просматриваемый</span><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; color: #222222">«Как искать группы, куда закинуть резюме»</p><div style="display: flex; gap: 26px"><div><div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 38px">4983</div><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 14px; line-height: 1.35; color: #222222">просмотра</p></div><div><div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 38px">0,5%</div><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 14px; line-height: 1.35; color: #222222">ERV</p></div></div></div>
+<div style="background: #5200DB; color: #F0F0F0; border: 3px solid #5200DB; border-radius: 26px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; position: relative"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 24px">а полюбили сильнее всех</span><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; color: #F0F0F0">«Оказалось, что про меня написали в „Сетке для авторов“»</p><div style="display: flex; gap: 26px"><div><div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 38px">177</div><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 14px; line-height: 1.35; color: #F0F0F0">просмотров</p></div><div><div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 38px">11,9%</div><p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 14px; line-height: 1.35; color: #F0F0F0">ERV — рекорд года</p></div></div></div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 32px; color: #222222">маленькие посты тоже главные</span><svg aria-hidden="true" width="340" height="14" viewBox="0 0 340 14" style="display: block"><path d="M4 9 C 102 4, 238 3, 336 6" stroke="#FFD13B" stroke-width="6" fill="none" stroke-linecap="round"/></svg></div></div></div></div></section><section class="slide" style="background: #9437FF" aria-label="10 из 11: Твои люди"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #9437FF; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp10" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="44" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="18" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#F0F0F0"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp10)"><ellipse cx="580" cy="330" rx="70" ry="150"/><ellipse cx="590" cy="990" rx="140" ry="110"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>10/11</span></div><h2 style="margin: 0; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.02; letter-spacing: -0.02em; text-transform: lowercase; color: #F0F0F0; text-align: left">твои люди</h2>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start"><span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 30px; line-height: 1.1; white-space: nowrap">Екатерина Завацкая</span><p style="margin: 0 0 0 18px; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; color: #F0F0F0">самая верная: писала в 7 разных месяцах</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start"><span style="display: inline-block; align-self: flex-start; transform: rotate(2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 30px; line-height: 1.1; white-space: nowrap">Михаил Трякин</span><p style="margin: 0 0 0 18px; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; color: #F0F0F0">всегда первый: 7 раз открывал обсуждение</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start"><span style="display: inline-block; align-self: flex-start; transform: rotate(-2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 30px; line-height: 1.1; white-space: nowrap">Юрий Андреев</span><p style="margin: 0 0 0 18px; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; color: #F0F0F0">скорость света: коммент через 6 минут</p></div>
+</div>
+<div style="flex-grow: 1"></div>
+<div style="background: #222222; border-radius: 26px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 900; font-size: 32px; color: #FFD13B">241 ответ</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; line-height: 1.35; color: #F0F0F0">ты оставила в комментариях — обычно в течение пары часов</p>
+</div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.35; color: #F0F0F0">октябрь — месяц новых людей: 51 человек впервые написал тебе</p></div></div></div></section><section class="slide" style="background: #222222" aria-label="11 из 11: Главный пост года"><div class="card"><div style="position: relative; width: 540px; height: 960px; overflow: hidden; background: #222222; color: #F0F0F0"><svg aria-hidden="true" width="540" height="960" viewBox="0 0 540 960" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<defs><filter id="sp12" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="40" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="20" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0" result="na"/>
+<feComposite in="b" in2="na" operator="arithmetic" k1="0" k2="1" k3="0.9" k4="-0.45" result="m"/>
+<feComponentTransfer in="m" result="t"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+<feFlood flood-color="#5200DB"/><feComposite operator="in" in2="t"/>
+</filter></defs>
+<g filter="url(#sp12)"><ellipse cx="270" cy="1000" rx="460" ry="270"/></g></svg><div style="position: relative; box-sizing: border-box; height: 100%; padding: 58px 40px 40px; display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; opacity: 0.6"><span>СЕТКА · ИТОГИ 2026</span><span>11/11</span></div><div style="display: flex; align-items: center; justify-content: space-between; background: #9437FF; border: 2px solid #222222; outline: 2px solid #9437FF; border-radius: 999px; padding: 12px 22px; font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.01em; text-transform: uppercase; color: #F0F0F0"><span>главный пост года</span><svg aria-hidden="true" width="34" height="20" viewBox="0 0 34 20"><path d="M3 4 L17 16 L31 3" stroke="#F0F0F0" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.35; color: #AEB3C8">13 октября</p>
+<div style="font-family: Unbounded, system-ui, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15; color: #F0F0F0">«Кем вы мечтали стать в детстве, а кем работаете сейчас?»</div>
+<div style="display: flex; gap: 14px; flex-wrap: wrap"><span style="display: inline-block; align-self: flex-start; transform: rotate(-3deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; white-space: nowrap">75 комментов</span><span style="display: inline-block; align-self: flex-start; transform: rotate(2deg); background: #F0F0F0; color: #5200DB; border: 3px solid #5200DB; border-radius: 999px; padding: 6px 22px 8px; font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; white-space: nowrap">2885 просмотров</span></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><div style="padding-top: 6px"><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" style="flex: none; margin-top: 2px"><path d="M2 14 C 10 12, 20 11, 28 12 M14 2 C 13 12, 15 22, 16 32" stroke="#F0F0F0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div><div style="flex: 1; padding: 6px 0 14px;  font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; color: #F0F0F0">во втором полугодии постов стало меньше, а разговоров — вдвое больше: 10,3 коммента на пост против 5,1</div></div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px; margin-bottom: 64px"><span style="font-family: Caveat, 'Comic Sans MS', cursive; font-weight: 700; font-size: 50px; color: #F0F0F0; text-align: center; line-height: 1">до встречи в 2027!</span><svg aria-hidden="true" width="380" height="14" viewBox="0 0 380 14" style="display: block"><path d="M4 9 C 114 4, 266 3, 376 6" stroke="#FFD13B" stroke-width="6" fill="none" stroke-linecap="round"/></svg></div></div></div></div></section>
+</div>
+<button class="again" id="again">Посмотреть ещё раз</button>
+</div>
+<button class="nav" id="next" aria-label="Следующая карточка"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</main>
+<p class="hint">Тап или стрелки — листать · зажать — пауза</p>
+<script>
+{
+const DUR = 7000;
+const stage = document.getElementById('stage'), reel = document.getElementById('reel');
+const slides = [...reel.querySelectorAll('.slide')], cards = [...reel.querySelectorAll('.card')];
+const barsBox = document.getElementById('bars'), again = document.getElementById('again');
+const prevB = document.getElementById('prev'), nextB = document.getElementById('next');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+barsBox.innerHTML = slides.map(() => '<div class="bar"><i></i></div>').join('');
+const fills = [...barsBox.querySelectorAll('i')];
+let idx = 0, t0 = performance.now(), elapsed = 0, paused = false, done = false;
+
+function fit() {
+  const narrow = innerWidth <= 700;
+  const availW = narrow ? innerWidth : innerWidth - 2 * (48 + 24) - 24;
+  const availH = narrow ? innerHeight : innerHeight - 64;
+  const s = Math.min(availW / 540, availH / 960);
+  const w = narrow ? innerWidth : 540 * s, h = narrow ? innerHeight : 960 * s;
+  stage.style.width = w + 'px'; stage.style.height = h + 'px';
+  const k = Math.min(w / 540, h / 960);
+  cards.forEach(c => { c.style.transform = `translate(${(w - 540 * k) / 2}px, ${(h - 960 * k) / 2}px) scale(${k})`; });
+  
+  reel.scrollTo({ left: idx * reel.clientWidth, behavior: 'auto' });
+}
+const ro = new ResizeObserver(fit); ro.observe(document.body);
+
+function paint() {
+  fills.forEach((f, i) => f.style.width = i < idx ? '100%' : i > idx ? '0%' : Math.min(100, elapsed / DUR * 100) + '%');
+  prevB.disabled = idx === 0; nextB.disabled = idx === slides.length - 1;
+  again.classList.toggle('on', idx === slides.length - 1);
+}
+function go(i) {
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  idx = i; elapsed = 0; t0 = performance.now(); done = false;
+  reel.scrollTo({ left: i * reel.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+  paint();
+}
+function tick(now) {
+  if (!paused && !done) {
+    elapsed = now - t0;
+    if (elapsed >= DUR) {
+      if (idx < slides.length - 1) go(idx + 1); else { elapsed = DUR; done = true; }
+    }
+  } else { t0 = now - elapsed; }
+  paint(); requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting && e.intersectionRatio > 0.6) {
+    const i = slides.indexOf(e.target);
+    if (i !== idx) { idx = i; elapsed = 0; t0 = performance.now(); done = false; paint(); }
+  }
+}), { root: reel, threshold: [0.6] });
+slides.forEach(s => io.observe(s));
+
+let down = null, holdT = null;
+reel.addEventListener('pointerdown', e => {
+  down = { x: e.clientX, y: e.clientY, t: performance.now() };
+  holdT = setTimeout(() => paused = true, 220);
+});
+reel.addEventListener('pointerup', e => {
+  clearTimeout(holdT);
+  const wasHold = paused; paused = false;
+  if (!down) return;
+  const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y) > 10;
+  down = null;
+  if (moved || wasHold) return;
+  const r = reel.getBoundingClientRect();
+  if (e.clientX - r.left < r.width * 0.33) go(idx - 1); else go(idx + 1);
+});
+reel.addEventListener('pointercancel', () => { clearTimeout(holdT); paused = false; down = null; });
+reel.addEventListener('contextmenu', e => e.preventDefault());
+prevB.addEventListener('click', () => go(idx - 1));
+nextB.addEventListener('click', () => go(idx + 1));
+again.addEventListener('click', e => { e.stopPropagation(); go(0); });
+again.addEventListener('pointerup', e => e.stopPropagation());
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); go(idx + 1); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx - 1); }
+  else if (e.key === ' ') { e.preventDefault(); paused = !paused; }
+});
+document.addEventListener('visibilitychange', () => { paused = document.hidden; });
+fit(); paint();
+}
+</script>
+</body>
+</html>
